@@ -1,0 +1,10 @@
+torch
+torchvision
+fastapi
+uvicorn
+transformers
+Pillow
+numpy
+python-multipart
+requests
+pydantic
